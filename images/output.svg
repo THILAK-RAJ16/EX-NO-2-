@@ -1,13 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="576" height="606" viewBox="0 0 288 303">
-<rect width="288" height="303" fill="#ffffff"/>
-<g fill="#111111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="400">
-<text x="8" y="24">Enter keyword: abcdef</text>
-<text x="8" y="50">Enter plaintext: THILAK</text>
-<text x="8" y="102">Key Matrix:</text>
-<text x="8" y="128">a b c d e</text>
-<text x="8" y="154">f g h i k</text>
-<text x="8" y="180">l m n o p</text>
-<text x="8" y="206">q r s t u</text>
-<text x="8" y="232">v w x y z</text>
-<text x="8" y="284">Cipher Text: sifoef</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="408" viewBox="0 0 620 408">
+<rect width="620" height="408" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Enter keyword: abcdef</text>
+<text x="32" y="78" fill="#f9fafb">Enter plaintext: THILAK</text>
+
+<text x="32" y="142" fill="#f9fafb">Key Matrix:</text>
+<text x="32" y="174" fill="#f9fafb">a b c d e</text>
+<text x="32" y="206" fill="#f9fafb">f g h i k</text>
+<text x="32" y="238" fill="#f9fafb">l m n o p</text>
+<text x="32" y="270" fill="#f9fafb">q r s t u</text>
+<text x="32" y="302" fill="#f9fafb">v w x y z</text>
+
+<text x="32" y="366" fill="#f9fafb">Cipher Text: sifoef</text>
+</g>
+</svg>
