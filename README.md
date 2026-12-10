@@ -105,5 +105,4 @@ int main() {
 ![Playfair Cipher output](images/output.svg)
 
 ## Result
-## Result
 The program is executed successfully.
