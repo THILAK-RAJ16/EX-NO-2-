@@ -97,3 +97,9 @@ Output:
 RESULT:
 The program is executed successfully
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run for reference; the source PDFs did not contain an output screenshot.*
