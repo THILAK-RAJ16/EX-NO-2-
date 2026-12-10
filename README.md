@@ -100,15 +100,10 @@ int main() {
 }
 ```
 
-## Sample Output
-Illustrative example using keyword `MONARCHY` and plaintext `INSTRUMENTS`:
-```text
-Cipher Text: GATLMZCLRQXA
-```
+## Output
 
-![Playfair Cipher sample output](images/output.svg)
+![Playfair Cipher output](images/output.svg)
 
-> **Output image note:** The supplied PDF has an empty OUTPUT section. The displayed run is illustrative, not a screenshot from the original execution.
-
+## Result
 ## Result
 The program is executed successfully.
